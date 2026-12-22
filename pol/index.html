@@ -12,6 +12,6 @@
 <link rel="manifest" href="manifest.webmanifest">
 <style>html,body{margin:0;height:100%;background:#0a0a0c}iframe{position:fixed;inset:0;width:100%;height:100%;border:0}</style>
 </head><body>
-<iframe id="f" allow="clipboard-write; fullscreen"></iframe>
-<script>document.getElementById("f").src="https://script.google.com/macros/s/AKfycbxAUjE3iC1oPXcOgdkp59LHXfcyfPvje41LZ6TWdlMnwgikfY9PeZqiHfZ7C_5qx76s0g/exec"+location.search;</script>
+<iframe id="f" data-x="https://script.google.com/macros/s/AKfycbxAUjE3iC1oPXcOgdkp59LHXfcyfPvje41LZ6TWdlMnwgikfY9PeZqiHfZ7C_5qx76s0g/exec" allow="clipboard-write; fullscreen"></iframe>
+<script>document.getElementById("f").src="https://script.google.com/macros/s/AKfycbxAUjE3iC1oPXcOgdkp59LHXfcyfPvje41LZ6TWdlMnwgikfY9PeZqiHfZ7C_5qx76s0g/exec"+location.search;window.addEventListener("message",function(e){var d=e.data;if(!d||d.oc!=="go"||typeof d.q!=="string")return;if(!/^https:\/\/[\w.-]+\.googleusercontent\.com$/.test(e.origin))return;if(!/^\?[\w=&%.\-]*$/.test(d.q))return;var f=document.getElementById("f");f.src=f.getAttribute("data-x")+d.q;});</script>
 </body></html>
