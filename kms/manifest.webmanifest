@@ -1,0 +1,14 @@
+{
+ "name": "ออค.คมศ.",
+ "short_name": "ออค.คมศ.",
+ "display": "standalone",
+ "background_color": "#18202f",
+ "theme_color": "#18202f",
+ "icons": [
+  {
+   "src": "icon.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  }
+ ]
+}
